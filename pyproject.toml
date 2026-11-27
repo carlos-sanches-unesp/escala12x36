@@ -1,0 +1,16 @@
+[project]
+name = "escala12x36"
+version = "0.1.0"
+description = "Estudo de escalas de trabalho 12x36"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools]
+py-modules = []
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

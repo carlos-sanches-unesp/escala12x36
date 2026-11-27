@@ -1,0 +1,4 @@
+data_referencia_inicial = "2026/12/26"
+dias_ciclo_inversao = 14
+ano_geracao_escala = 2027
+arquivo_saida = "results/escala.csv"
